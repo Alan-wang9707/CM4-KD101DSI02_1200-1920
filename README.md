@@ -13,7 +13,7 @@ We provide industrial tft lcd and touch panel, and made a convert board to conne
 · Pull the latest Raspberry Pi source code in a virtual machine. \
 <img width="627" height="79" alt="image" src="https://github.com/user-attachments/assets/8dab5eae-6d12-4cfa-a586-497193d5bb1f" /> \
 · And git clone our driver and device tree and place them in the corresponding directory \
-<img width="740" height="44" alt="image" src="https://github.com/user-attachments/assets/a61dab3f-3559-4411-b56e-59318490d53d" />
+<img width="830" height="55" alt="image" src="https://github.com/user-attachments/assets/d33e0aea-865b-4445-8fc9-5929d42b68de" />
 # Step 3：
 · Compile the kernel and device tree according to the official procedure to generate the corresponding .KO and .dtbo files.\
 详情请见：https://www.raspberrypi.com/documentation/computers/linux_kernel.html#kernel

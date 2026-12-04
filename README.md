@@ -25,4 +25,5 @@ We provide industrial tft lcd and touch panel, and made a convert board to conne
 · sudo depmod -a
 #  Step 6：
 · Simply modify your config.txt file and add the corresponding dtoverlay.\
-<img width="426" height="35" alt="image" src="https://github.com/user-attachments/assets/80cced2c-e80e-4b28-bc36-585923dc2ceb" />
+<img width="482" height="72" alt="image" src="https://github.com/user-attachments/assets/bce7ac5d-ef46-4bd9-8146-346fd366f570" />
+
